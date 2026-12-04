@@ -24,10 +24,17 @@ pr11 — Работа с датой и временем: классы Date, Cale
 Задание 4. Формирование объектов Date и Calendar из ввода пользователя. Код последовательно запрашивает <Год> <Месяц> <Число> <Часы> <Минуты> и строит по ним три представления одного момента: объект Calendar (new GregorianCalendar(year, month - 1, day, hour, minute) — вычитание единицы у месяца обязательно, так как в Calendar месяцы нумеруются с 0), объект Date через cal.getTime() и объект Date напрямую из миллисекунд эпохи (new Date(cal.getTimeInMillis())). Дополнительно показан разбор строки через SimpleDateFormat.parse() как третий способ получить Date. Все представления выводятся в едином формате yyyy-MM-dd HH:mm.
 
 Использованные классы и методы
+
 java.util.Date() и java.util.Date(long date) — текущая дата/время и дата из миллисекунд с 01.01.1970 00:00:00 GMT.
+
 System.currentTimeMillis() — текущее время в миллисекундах с эпохи.
+
 Date.before(), Date.after(), Date.compareTo() — сравнение дат.
+
 SimpleDateFormat — форматирование даты в строку и разбор строки в дату.
+
 DateFormat.getDateInstance(SHORT / MEDIUM / FULL) — короткий, средний и полный форматы даты с учётом локали.
+
 Calendar.getInstance(), GregorianCalendar(...) — получение календаря на текущий момент и на заданные поля.
+
 Calendar.get(), Calendar.set(), Calendar.add(), Calendar.getTime(), Calendar.getTimeInMillis() — чтение и установка полей даты (YEAR, MONTH, DAY_OF_MONTH, HOUR_OF_DAY, MINUTE, SECOND) и преобразование Calendar → Date.
